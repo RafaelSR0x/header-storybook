@@ -1,0 +1,19 @@
+body {
+	margin: 0;
+	font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+	background: #0b1120;
+	color: #e2e8f0;
+}
+
+.app {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+	padding: 2.5rem;
+	box-sizing: border-box;
+}
+
+.app__content {
+	max-width: 960px;
+}
